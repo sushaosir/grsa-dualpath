@@ -29,6 +29,7 @@ protocol data:
 ```bash
 python src/data_loader.py            # or call process_and_save_dataset(...) directly
 ```
+How each dataset was processed (dimensions, splits, budgets): see [`dataset_card.md`](dataset_card.md).
 
 ## Quick start
 
