@@ -1,4 +1,4 @@
-# Dual-Path Online RVFL for Extremely Imbalanced Unlabeled Streams
+# GRSA-DualPath: Admission-Gated Dual-Path Online Diagnosis for Extremely Imbalanced Unlabeled Streams
 
 Reference implementation of **ClassMahal + GRSA + Dual-Path + ASC**, an online fault-diagnosis
 framework for zero-online-label, extremely long-tailed data streams.
