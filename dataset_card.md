@@ -138,6 +138,12 @@ used (the dimension of every match is listed in §1).
   `data_loader.py` (the extractor evolved while the experiments were being run). The
   *effective* configuration of each dataset is the one tabulated in §1–§3 and re-verified in
   §6; that is the configuration the paper reports.
+* **SEU order-axis calibration.** The 8 order-band energies were computed with `fs = 20 kHz` for the
+  FFT axis, whereas the distributor's raw sampling rate is 25.6 kHz. Because every band is defined in
+  **orders** (`order = frequency / shaft frequency`), the choice of `fs` only rescales the order axis
+  and leaves the band structure unchanged; the features are therefore unaffected up to that
+  rescaling. The paper accordingly reports the distributor's 25.6 kHz raw rate and defines the bands
+  in orders rather than in absolute Hz.
 * **No redistribution.** Raw signals stay at their original providers (links in §1). This
   repository ships the extraction/stream-construction code, the seeds and the split indices,
   which is what is needed to rebuild the same matrices from the public raw data.
